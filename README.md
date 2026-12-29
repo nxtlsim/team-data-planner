@@ -27,4 +27,8 @@ Shows the cost at the NXTL pay-as-you-go rate for the chosen country, using the 
 ## Files
 `docs/` index.html, manifest.json, sw.js, rates.json, icon-192.png, icon-512.png
 
+## NXTL eSIM in Telegram
+
+Buy a travel data eSIM for 180+ countries, top up, check usage and manage your eSIMs with [@NXTLeSIMBot](https://t.me/NXTLeSIMBot). [How to use NXTL in Telegram](https://nxtlsim.com/help/use-nxtl-in-telegram/).
+
 MIT licence. Built by [NXTL eSIM](https://nxtlsim.com/?utm_source=github&utm_medium=readme&utm_campaign=team-data-planner). Cover photo: cottonbro studio on Pexels.
